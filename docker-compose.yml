@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  churn-prediction-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: churn-prediction-flask
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    labels:
+      - "com.example.description=Churn Prediction Flask App"
+      - "com.example.version=1.0"

@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# UV cache
+.uv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+README*.md
+!README.md
+
+# Tests
+test*.py
+*_test.py
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Data files (except model)
+data/*.csv
+!data/churn_model_clean.pkl
+
+# Old/backup files
+*.bak
+*.old
+*_old.*
+*_new.*
+templates/index_old.html
+templates/index.html.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose*.yml
+Dockerfile*
+!Dockerfile
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Misc
+*.log
+.env
+.env.*
+!.env.example

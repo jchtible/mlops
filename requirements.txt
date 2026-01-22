@@ -1,0 +1,13 @@
+# API Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.5
+
+# Machine Learning
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.2.3
+joblib==1.4.2
+
+# HTTP Client (pour tester l'API)
+httpx==0.28.1
