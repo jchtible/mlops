@@ -8,7 +8,7 @@ import json
 BASE_URL = "http://localhost:8000"
 
 
-def test_health():
+def health():
     """Teste l'endpoint de health check"""
     print("🏥 Test de l'endpoint /health")
     response = httpx.get(f"{BASE_URL}/health")
@@ -16,7 +16,7 @@ def test_health():
     print(f"   Response: {response.json()}\n")
 
 
-def test_model_info():
+def model_info():
     """Teste l'endpoint d'information du modèle"""
     print("ℹ️  Test de l'endpoint /model/info")
     response = httpx.get(f"{BASE_URL}/model/info")
@@ -24,7 +24,7 @@ def test_model_info():
     print(f"   Response: {json.dumps(response.json(), indent=2)}\n")
 
 
-def test_single_prediction():
+def single_prediction():
     """Teste une prédiction unique"""
     print("🔮 Test de prédiction unique /predict")
 
@@ -50,7 +50,7 @@ def test_single_prediction():
     print(f"   Probabilité: {result['churn_probability']:.2%}\n")
 
 
-def test_batch_prediction():
+def batch_prediction():
     """Teste une prédiction en batch"""
     print("📦 Test de prédiction en batch /predict/batch")
 
